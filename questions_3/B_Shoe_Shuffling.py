@@ -4,26 +4,28 @@ for _ in range(t):
     n = int(input())
     x = list(map(int,input().split()))
 
+    dik = {}
     a = 0
-    start = 0
-    end = 0
-    last = x[0]
-    dili = []
-    for i in x:
-        if x.count(i)==1:
+    for i in range(n):
+        if x[i] in dik:
+            dik[x[i]].append(i+1)
+        else:
+            dik[x[i]]=[i+1]
+    for i in dik:
+        if len(dik[i])==1:
             a = 1
             break
-        
-        if last == i:
-            end+=1
-        else:
-            last = i
-            dili.append((start,end))
-            start = end
-    print(dili)
-
-
+        dik[i] = [dik[i][-1]]+dik[i][:len(dik[i])-1]
+    b = []
     if a==1:
-        print("-1")
+        print(-1)
     else:
-        print()
+        for i in x:
+            b.append(dik[i][0])
+            dik[i].remove(dik[i][0])
+        s = []
+        for i in b:
+            s.append(str(i))
+        print(" ".join(s))
+    
+
