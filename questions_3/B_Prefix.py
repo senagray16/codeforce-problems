@@ -6,20 +6,20 @@ for _ in range(t):
 
     for i in range(n):
         if i == 0:
-            high = x[0]   
-            low = x[0]    
+            a = x[0]   
+            b = x[0]    
             ans = x[0]    
         else:
             
-            best = max(x[i] - high, x[i], x[i] + high, x[i] - low, x[i] + low)
+            best = max(x[i] - a, x[i], x[i] + a, x[i] - b, x[i] + b)
             if best > ans:
                 ans = best
 
             
-            high1 = max(x[i], high + x[i], 2 * high + x[i], low + x[i], 2 * low + x[i])
-            low1 = min(x[i], high + x[i], 2 * high + x[i], low + x[i], 2 * low + x[i])
+            a1 = max(x[i], a + x[i], 2 * a + x[i], b + x[i], 2 * b + x[i])
+            b1 = min(x[i], a + x[i], 2 * a + x[i], b + x[i], 2 * b + x[i])
 
-            high = high1
-            low = low1
+            a = a1
+            b = b1
 
     print(ans)
