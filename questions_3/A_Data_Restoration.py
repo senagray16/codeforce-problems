@@ -1,11 +1,11 @@
 n = int(input())
-
+ 
 x = list(map(int,input().split()))
 y = sorted(x)
-
+ 
 i = 0
 j = n-1
-
+ 
 b = -1
 a = -1
 while(j>=i):
@@ -21,8 +21,8 @@ while(j>=i):
             j-=1
     if a!=-1 and b!=-1:
         break
-
-
+ 
+ 
 if a==-1 and b==-1:
     print(0)
 else:

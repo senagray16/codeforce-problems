@@ -1,10 +1,23 @@
 t = int(input())
+
 for _ in range(t):
     n = int(input())
-    x= list(map(int,input().split()))
-    num = 0
+    a = list(map(int, input().split()))
+    
+    dik = {}
     for i in range(n):
-        for j in range(i,n):
-            if (i+1+j+1)==x[i]*x[j]:
-                num +=1
-    print(num)
+        dik[a[i]] = i + 1
+        
+    ans = 0
+    for i in range(n):
+        v = a[i]
+        idx1 = i + 1
+        
+        for m in range(v, 2 * n, v):
+            idx2 = m - idx1
+            k = m // v
+            if idx2 > idx1 and idx2 <= n:
+                if k in dik and dik[k] == idx2:
+                    ans += 1
+                    
+    print(ans)
