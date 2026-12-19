@@ -1,6 +1,7 @@
-def gcd(a,b):
-    if b==0:
-        return a
-    return gcd(b,a%b)
+a,b = 31,40
 
-gcd(10,5)
+
+a = a>>2
+a = a & 1
+
+print(a)
