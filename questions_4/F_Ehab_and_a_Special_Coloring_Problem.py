@@ -19,7 +19,7 @@ for i in range(int(math.sqrt(n)) + 1):
         count+=1
 
 for i in range(n+1):
-    if type(arr[i])==bool:
+    if type(arr[i])==bool:ddd
         arr[i] = count
         count +=1
 f = ""
