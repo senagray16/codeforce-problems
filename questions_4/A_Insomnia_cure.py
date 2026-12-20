@@ -8,7 +8,7 @@ d = int(input())
 
 f = int(input())
 
-for i in range(1,f+1):
+for i in range(1,f+1):222
     if i%a ==0:
         continue
     if i%b == 0:
