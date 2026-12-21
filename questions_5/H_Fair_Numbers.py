@@ -1,31 +1,15 @@
-import math
+def is_fair(x):
+    temp = x
+    while temp > 0:
+        d = temp % 10
+        if d != 0 and x % d != 0:
+            return False
+        temp //= 10
+    return True
 
 t = int(input())
-
 for _ in range(t):
     x = int(input())
-    y = str(x)
-
-    y = map(int,list(y))
-    arr = []
-    for i in y:
-        if i!=0:
-            arr.append(i)
-    
-    a = math.lcm(*arr)
-    f = x%a==0
-    while(not f):
-        x = x + 1
-        y = str(x)
-
-        y = map(int,list(y))
-        arr = []
-        for i in y:
-            if i!=0:
-                arr.append(i)
-        
-        a = math.lcm(*arr)
-        f = x%a==0
+    while not is_fair(x):
+        x += 1
     print(x)
-
-    
