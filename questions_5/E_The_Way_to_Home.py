@@ -16,4 +16,4 @@ while(i!=n-1):
         break
     i += (k-b)
     count+=1
-print(count)lll
+print(count)
