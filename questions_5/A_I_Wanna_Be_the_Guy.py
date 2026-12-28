@@ -13,4 +13,4 @@ for i in range(1,n+1):
 if a==1:
     print("Oh, my keyboard!")
 else:
-    print("I become the guy.")kkk
+    print("I become the guy.")
