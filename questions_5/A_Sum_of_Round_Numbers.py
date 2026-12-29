@@ -12,5 +12,5 @@ for _ in range(t):
     print(len(arr))
     b = ""
     for i in arr:
-        b += str(i) +" "kkkk
+        b += str(i) +" "
     print(b)
