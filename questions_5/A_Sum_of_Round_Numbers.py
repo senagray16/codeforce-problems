@@ -9,6 +9,7 @@ for _ in range(t):
         ho = num*(10**(a-(i+1)))
         if ho!=0:
             arr.append(ho)
+
     print(len(arr))
     b = ""
     for i in arr:
