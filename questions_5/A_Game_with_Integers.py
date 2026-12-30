@@ -5,4 +5,4 @@ for _ in range(t):
     if n%3==0:
         print("Second")
     else:
-        print("First")aaa
+        print("First")
