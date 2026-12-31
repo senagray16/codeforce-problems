@@ -11,4 +11,4 @@ for _ in range(t):
     if n%2==0:
         print((n//2)-1)
     else:
-        print(n//2)
+        print(n//2)ddddd
