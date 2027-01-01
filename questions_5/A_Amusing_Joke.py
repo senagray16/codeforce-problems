@@ -19,7 +19,7 @@ else:
             h = 1
         else:
             z = z[:z.index(y[j])]+z[z.index(y[j])+1:]
-    if h==1:
+    if h==1:dddd
         print("NO")
     else:
         print("YES")
